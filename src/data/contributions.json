@@ -3,19 +3,19 @@
   "foundations": {
     "cncf": {
       "label": "CNCF",
-      "merged": 352,
-      "repositories": 60
+      "merged": 394,
+      "repositories": 61
     }
   },
   "top": [
     {
       "repository": "kubernetes-sigs/kueue",
-      "merged": 106,
+      "merged": 138,
       "cncf": true
     },
     {
       "repository": "kubernetes/kubernetes",
-      "merged": 60,
+      "merged": 66,
       "cncf": true
     },
     {
@@ -24,18 +24,18 @@
       "cncf": true
     },
     {
-      "repository": "RocketPy-Team/RocketPy",
-      "merged": 24,
+      "repository": "zephyrproject-rtos/zephyr",
+      "merged": 36,
       "cncf": false
     },
     {
-      "repository": "zephyrproject-rtos/zephyr",
-      "merged": 23,
+      "repository": "RocketPy-Team/RocketPy",
+      "merged": 28,
       "cncf": false
     },
     {
       "repository": "kubernetes/test-infra",
-      "merged": 15,
+      "merged": 17,
       "cncf": true
     },
     {
@@ -46,6 +46,16 @@
     {
       "repository": "kubernetes-sigs/dra-driver-cpu",
       "merged": 10,
+      "cncf": true
+    },
+    {
+      "repository": "apache/yunikorn-k8shim",
+      "merged": 8,
+      "cncf": false
+    },
+    {
+      "repository": "kubernetes-sigs/dra-driver-nvidia-gpu",
+      "merged": 8,
       "cncf": true
     },
     {
@@ -87,6 +97,16 @@
       "repository": "sysprog21/muxleq",
       "merged": 6,
       "cncf": false
+    },
+    {
+      "repository": "k8snetworkplumbingwg/dra-driver-sriov",
+      "merged": 5,
+      "cncf": false
+    },
+    {
+      "repository": "kubernetes-sigs/prow",
+      "merged": 5,
+      "cncf": true
     },
     {
       "repository": "volcano-sh/volcano",
@@ -139,14 +159,14 @@
       "cncf": true
     },
     {
+      "repository": "gke-labs/kueue-optimizer",
+      "merged": 3,
+      "cncf": false
+    },
+    {
       "repository": "k8s-operatorhub/community-operators",
       "merged": 3,
       "cncf": true
-    },
-    {
-      "repository": "k8snetworkplumbingwg/dra-driver-sriov",
-      "merged": 3,
-      "cncf": false
     },
     {
       "repository": "kagent-dev/website",

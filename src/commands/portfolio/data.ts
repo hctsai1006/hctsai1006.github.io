@@ -39,6 +39,7 @@ export interface Advisory {
   readonly role: string;
   readonly published: string;
   readonly cve: string | null;
+  readonly inGlobalDatabase: boolean;
   readonly foundation: string;
   readonly fixedIn: string;
   readonly summary: string;

@@ -1,9 +1,9 @@
 {
   "capturedFrom": "/home/winlab/dev/personal-homepage/open-source/index.html",
-  "capturedAt": "2026-11-13",
+  "capturedAt": "2026-12-11",
   "metrics": {
-    "merged": 509,
-    "projects": 114,
+    "merged": 592,
+    "projects": 119,
     "foundations": 11
   },
   "cncfRepositories": [
@@ -62,6 +62,7 @@
     "openchoreo/openchoreo",
     "opentofu/opentofu",
     "perses/perses",
+    "prometheus-community/helm-charts",
     "prometheus/docs",
     "prometheus/prometheus",
     "score-spec/community-provisioners",

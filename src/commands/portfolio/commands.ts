@@ -314,8 +314,9 @@ const GET_ADVISORY_MANIFEST = manifest({
   synopsis: 'List published security advisories that credit me.',
   notes:
     'Every entry is named in the advisory credits with status accepted. The Zephyr entry ' +
-    'carries CVE-2026-19737, issued by Zephyr as its own CNA and published on CVE.org; the Istio and Volcano ' +
-    'entries have no CVE yet. None is in the GitHub global advisory database or OSV yet — that ' +
+    'carries CVE-2026-19737, issued by Zephyr as its own CNA, and the Istio entry carries ' +
+    'CVE-2026-144418, issued by GitHub; both are published on CVE.org. Only the Istio entry is in the ' +
+    'GitHub global advisory database and OSV. That ' +
     'is carried on each row as HasCve, Cve and InGlobalDatabase rather than left to a footnote, ' +
     'because a reader filtering these objects should see it too.',
   capabilities: ['portfolio.read'],
@@ -353,7 +354,7 @@ export function advisoryRows(filters: {
         // or exported must carry the caveat with it.
         HasCve: a.cve !== null,
         Cve: a.cve ?? '',
-        InGlobalDatabase: false,
+        InGlobalDatabase: a.inGlobalDatabase,
       },
       T('Advisory'),
     ),
