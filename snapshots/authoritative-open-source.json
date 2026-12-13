@@ -1,9 +1,9 @@
 {
   "capturedFrom": "/home/winlab/dev/personal-homepage/open-source/index.html",
-  "capturedAt": "2026-12-11",
+  "capturedAt": "2026-12-18",
   "metrics": {
-    "merged": 592,
-    "projects": 119,
+    "merged": 604,
+    "projects": 121,
     "foundations": 11
   },
   "cncfRepositories": [
@@ -22,6 +22,7 @@
     "helm/helm",
     "jaegertracing/jaeger-ui",
     "k8s-operatorhub/community-operators",
+    "kagent-dev/kagent",
     "kagent-dev/website",
     "kai-scheduler/KAI-Scheduler",
     "kedacore/keda",

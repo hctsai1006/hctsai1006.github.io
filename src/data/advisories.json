@@ -2,6 +2,20 @@
   "$comment": "Published security advisories that credit me by name.",
   "advisories": [
     {
+      "id": "GHSA-xwc2-cqp6-f85h",
+      "repository": "osrg/gobgp",
+      "severity": "5.3 medium",
+      "role": "reporter",
+      "published": "2026-12-16",
+      "cve": null,
+      "inGlobalDatabase": false,
+      "foundation": "osrg",
+      "fixedIn": "v4.9.0(v3 不修)",
+      "summary": "BGP 鄰居送來長度 12 的 VPLS NLRI 時,解碼沒填 route distinguisher 就當成成功;這條路由之後轉送給其他鄰居或送往 BMP 時解參考空指標,整個 gobgpd 當掉、所有 session 斷線。只有協商了 L2VPN/VPLS 的鄰居能觸發(CWE-476)。",
+      "url": "https://github.com/osrg/gobgp/security/advisories/GHSA-xwc2-cqp6-f85h",
+      "bulletin": null
+    },
+    {
       "id": "GHSA-93vf-7wpc-3qjq",
       "repository": "helm/helm",
       "severity": "6.9 medium",

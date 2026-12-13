@@ -3,19 +3,19 @@
   "foundations": {
     "cncf": {
       "label": "CNCF",
-      "merged": 394,
-      "repositories": 61
+      "merged": 412,
+      "repositories": 62
     }
   },
   "top": [
     {
       "repository": "kubernetes-sigs/kueue",
-      "merged": 138,
+      "merged": 141,
       "cncf": true
     },
     {
       "repository": "kubernetes/kubernetes",
-      "merged": 66,
+      "merged": 67,
       "cncf": true
     },
     {
@@ -25,7 +25,7 @@
     },
     {
       "repository": "zephyrproject-rtos/zephyr",
-      "merged": 36,
+      "merged": 38,
       "cncf": false
     },
     {
@@ -35,7 +35,7 @@
     },
     {
       "repository": "kubernetes/test-infra",
-      "merged": 17,
+      "merged": 19,
       "cncf": true
     },
     {
@@ -180,6 +180,11 @@
     },
     {
       "repository": "kubernetes-sigs/signalhound",
+      "merged": 3,
+      "cncf": true
+    },
+    {
+      "repository": "kubernetes/website",
       "merged": 3,
       "cncf": true
     },
