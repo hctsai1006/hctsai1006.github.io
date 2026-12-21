@@ -1,12 +1,13 @@
 {
   "capturedFrom": "/home/winlab/dev/personal-homepage/open-source/index.html",
-  "capturedAt": "2026-12-18",
+  "capturedAt": "2026-12-22",
   "metrics": {
-    "merged": 604,
-    "projects": 121,
+    "merged": 619,
+    "projects": 124,
     "foundations": 11
   },
   "cncfRepositories": [
+    "Project-HAMi/HAMi",
     "argoproj/argo-workflows",
     "cert-manager/cert-manager",
     "cncf-tags/container-device-interface",
