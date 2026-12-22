@@ -3,14 +3,14 @@
   "foundations": {
     "cncf": {
       "label": "CNCF",
-      "merged": 424,
+      "merged": 425,
       "repositories": 63
     }
   },
   "top": [
     {
       "repository": "kubernetes-sigs/kueue",
-      "merged": 146,
+      "merged": 147,
       "cncf": true
     },
     {
