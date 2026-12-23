@@ -1,9 +1,9 @@
 {
   "capturedFrom": "/home/winlab/dev/personal-homepage/open-source/index.html",
-  "capturedAt": "2026-12-22",
+  "capturedAt": "2026-12-24",
   "metrics": {
-    "merged": 620,
-    "projects": 124,
+    "merged": 638,
+    "projects": 131,
     "foundations": 11
   },
   "cncfRepositories": [
@@ -42,6 +42,7 @@
     "kubernetes-sigs/dranet",
     "kubernetes-sigs/external-dns",
     "kubernetes-sigs/kernel-module-management",
+    "kubernetes-sigs/kubebuilder",
     "kubernetes-sigs/kubespray",
     "kubernetes-sigs/kueue",
     "kubernetes-sigs/prow",
@@ -68,6 +69,9 @@
     "prometheus/docs",
     "prometheus/prometheus",
     "score-spec/community-provisioners",
+    "score-spec/docs",
+    "score-spec/score-compose",
+    "score-spec/score-k8s",
     "submariner-io/submariner-operator",
     "volcano-sh/volcano"
   ]

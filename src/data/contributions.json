@@ -3,8 +3,8 @@
   "foundations": {
     "cncf": {
       "label": "CNCF",
-      "merged": 425,
-      "repositories": 63
+      "merged": 434,
+      "repositories": 67
     }
   },
   "top": [
@@ -35,7 +35,7 @@
     },
     {
       "repository": "kubernetes/test-infra",
-      "merged": 20,
+      "merged": 21,
       "cncf": true
     },
     {
@@ -64,6 +64,16 @@
       "cncf": false
     },
     {
+      "repository": "kamailio/kamailio",
+      "merged": 7,
+      "cncf": false
+    },
+    {
+      "repository": "kubernetes-sigs/kernel-module-management",
+      "merged": 7,
+      "cncf": true
+    },
+    {
       "repository": "open-telemetry/opentelemetry-collector-contrib",
       "merged": 7,
       "cncf": true
@@ -84,7 +94,7 @@
       "cncf": true
     },
     {
-      "repository": "kubernetes-sigs/kernel-module-management",
+      "repository": "kubernetes-sigs/prow",
       "merged": 6,
       "cncf": true
     },
@@ -102,11 +112,6 @@
       "repository": "k8snetworkplumbingwg/dra-driver-sriov",
       "merged": 5,
       "cncf": false
-    },
-    {
-      "repository": "kubernetes-sigs/prow",
-      "merged": 5,
-      "cncf": true
     },
     {
       "repository": "volcano-sh/volcano",
@@ -130,6 +135,11 @@
     },
     {
       "repository": "kptdev/porch",
+      "merged": 4,
+      "cncf": true
+    },
+    {
+      "repository": "kubernetes-sigs/signalhound",
       "merged": 4,
       "cncf": true
     },
@@ -159,6 +169,11 @@
       "cncf": true
     },
     {
+      "repository": "containerd/containerd",
+      "merged": 3,
+      "cncf": true
+    },
+    {
       "repository": "gke-labs/kueue-optimizer",
       "merged": 3,
       "cncf": false
@@ -180,11 +195,6 @@
     },
     {
       "repository": "kubernetes-sigs/external-dns",
-      "merged": 3,
-      "cncf": true
-    },
-    {
-      "repository": "kubernetes-sigs/signalhound",
       "merged": 3,
       "cncf": true
     },
