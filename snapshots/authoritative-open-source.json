@@ -1,12 +1,13 @@
 {
   "capturedFrom": "/home/winlab/dev/personal-homepage/open-source/index.html",
-  "capturedAt": "2026-11-13",
+  "capturedAt": "2026-12-24",
   "metrics": {
-    "merged": 509,
-    "projects": 114,
+    "merged": 638,
+    "projects": 131,
     "foundations": 11
   },
   "cncfRepositories": [
+    "Project-HAMi/HAMi",
     "argoproj/argo-workflows",
     "cert-manager/cert-manager",
     "cncf-tags/container-device-interface",
@@ -22,6 +23,7 @@
     "helm/helm",
     "jaegertracing/jaeger-ui",
     "k8s-operatorhub/community-operators",
+    "kagent-dev/kagent",
     "kagent-dev/website",
     "kai-scheduler/KAI-Scheduler",
     "kedacore/keda",
@@ -40,6 +42,7 @@
     "kubernetes-sigs/dranet",
     "kubernetes-sigs/external-dns",
     "kubernetes-sigs/kernel-module-management",
+    "kubernetes-sigs/kubebuilder",
     "kubernetes-sigs/kubespray",
     "kubernetes-sigs/kueue",
     "kubernetes-sigs/prow",
@@ -62,9 +65,13 @@
     "openchoreo/openchoreo",
     "opentofu/opentofu",
     "perses/perses",
+    "prometheus-community/helm-charts",
     "prometheus/docs",
     "prometheus/prometheus",
     "score-spec/community-provisioners",
+    "score-spec/docs",
+    "score-spec/score-compose",
+    "score-spec/score-k8s",
     "submariner-io/submariner-operator",
     "volcano-sh/volcano"
   ]

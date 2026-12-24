@@ -7,10 +7,10 @@
   },
   "affiliation": "National Yang Ming Chiao Tung University — Computer Science",
   "stats": {
-    "merged": 509,
-    "projects": 114,
+    "merged": 638,
+    "projects": 131,
     "foundations": 11,
-    "asOf": "2026-11-14"
+    "asOf": "2026-12-25"
   },
   "lines": [
     {
@@ -28,6 +28,10 @@
     {
       "kind": "body",
       "text": "Kubernetes v1.38 Release Team · Signal Shadow"
+    },
+    {
+      "kind": "body",
+      "text": "Kueue DRA KEP-2941 · Co-author"
     },
     {
       "kind": "body",

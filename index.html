@@ -153,15 +153,15 @@
     <h2>蔡秀吉 Hsiu-Chi Tsai (thc1006)</h2>
     <p>國立陽明交通大學 資訊工程。CNCF Ambassador；Nephio (Linux Foundation Networking)
        Technical Steering Committee member；Kubernetes v1.38 Release Team（Signal Shadow）；
-       Zephyr RTOS 與 M5Stack platforms maintainer。</p>
+       Kueue DRA KEP-2941 co-author；Zephyr RTOS 與 M5Stack platforms maintainer。</p>
     <!-- ⚠️ 下面這行是 SEO/無 JS 用的靜態文字,不能由 JS 產生,所以是唯一還要手動同步的計數。
          改 D.stats 時記得一起改,tools/check-numbers.js 會比對兩邊。 -->
-    <p>509 個已合併的上游 pull request,橫跨 114 個專案與 11 個基金會。</p>
+    <p>638 個已合併的上游 pull request,橫跨 131 個專案與 11 個基金會。</p>
     <ul>
       <li>著作:IEEE SCC 2026、IEEE WF-PST 2026、ICAIMS 2026 (IEEE) 已接受,TASTI 2026 口頭發表,另有預印本。ORCID 0000-0001-7421-8027</li>
       <li>獲獎:2023 總統教育獎 · 奮發向上獎;2026 國科會大專學生研究創作獎;2026 Make NTU 強茂企業獎第一名;2026 臺灣太空事務青年人才選訓計畫入選;2025 梅竹黑客松第一名</li>
       <li>專案:Nephio TSC 治理、Kubernetes DRA 正確性稽核、O-RAN × LEO NTN</li>
-      <li>安全:nats GHSA-27c4-m7hq-v6pw、zephyr GHSA-5g9q-h8wq-rrf3(CVE-2026-19737)、istio GHSA-qm8v-g4f9-qhjx 與 volcano GHSA-j38h-7pfq-cxmw 四則已發佈的 advisory,皆在 credits 具名</li>
+      <li>安全:gobgp GHSA-xwc2-cqp6-f85h、helm GHSA-93vf-7wpc-3qjq、nats GHSA-27c4-m7hq-v6pw、zephyr GHSA-5g9q-h8wq-rrf3(CVE-2026-19737)、istio GHSA-qm8v-g4f9-qhjx(CVE-2026-144418)、volcano GHSA-j38h-7pfq-cxmw 與 insomniacslk/dhcp GO-2026-6237 七則已發佈的 advisory,皆在 credits 具名</li>
     </ul>
     <p>權威來源(所有內容以個人網站為準):
        <a href="https://people.cs.nycu.edu.tw/~hctsai1006/">個人網站</a> ·
@@ -220,40 +220,52 @@ const D={
      現在 profile / README 種子 / timeline / Get-Contribution 全部從這裡算,改一次就好。
      唯一還要手動改的是 <noscript> 那段(SEO 用、不能靠 JS 產生)——tools/check-numbers.js 會盯著它。
      權威來源:people.cs.nycu.edu.tw/~hctsai1006/open-source/ 的 os-metrics。 */
-  stats:{merged:509, projects:114, foundations:11, asOf:'2026-11-14'},
+  stats:{merged:638, projects:131, foundations:11, asOf:'2026-12-25'},
   profile:[['head','thc1006  (蔡秀吉 · Hsiu-Chi Tsai)'],
     ['','CNCF Ambassador'],
     ['','Nephio (Linux Foundation Networking) Technical Steering Committee Member'],
     ['','Kubernetes v1.38 Release Team · Signal Shadow'],
+    ['','Kueue DRA KEP-2941 · Co-author'],
     ['','Zephyr RTOS · M5Stack Platforms Maintainer'],
     ['accent','__STATS__'],
     ['muted','National Yang Ming Chiao Tung University — Computer Science'],
     ['muted','NYCU CS WinLab · Research Assistant']],
   /* contribTop 只記已合併的 PR,而且是 **top 清單不是全集**,逐列加總本來就不等於 stats.merged,別去「修正」。
      審查中的一律寫進 buildSeed 的 in-review.md。
-     數字全部來自 NYCU CS /open-source/ 的 Ledger 逐 repo 實際計數(2026-11-14 對帳過,收合併數 3 以上的 repo)。 */
+     數字全部來自 NYCU CS /open-source/ 的 Ledger 逐 repo 實際計數(2026-12-02 對帳過,收合併數 3 以上的 repo)。 */
   /* 第三欄 1 = 該 repo 屬 CNCF（Sandbox/Incubating/Graduated 都算），-Foundation CNCF 依它過濾。
      以前這裡靠一條寫死的關鍵字 regex 判斷，換 repo 就會判錯 —— 2026-08-27 實測 argo-workflows
      與 community-operators 明明是 CNCF 卻被漏掉。分桶以 /open-source/ 的 Ledger 為準，
      tools/check-numbers.js 會拿權威頁的 CNCF section 逐列核對這個旗標。 */
-  contribTop:[['kubernetes-sigs/kueue',106,1],['kubernetes/kubernetes',60,1],['open-telemetry/opentelemetry-cpp',42,1],
-    ['RocketPy-Team/RocketPy',24,0],['zephyrproject-rtos/zephyr',23,0],['kubernetes/test-infra',15,1],
-    ['ocudu/ocudu',14,0],['kubernetes-sigs/dra-driver-cpu',10,1],['nephio-project/nephio',8,0],
-    ['open-telemetry/opentelemetry-collector-contrib',7,1],['cloud-native-taiwan/infra-labs-docs',6,0],
-    ['jaegertracing/jaeger-ui',6,1],['kubernetes-sigs/dranet',6,1],
-    ['kubernetes-sigs/kernel-module-management',6,1],['llm-d/llm-d-router',6,1],['sysprog21/muxleq',6,0],
-    ['volcano-sh/volcano',5,1],['AcademySoftwareFoundation/rawtoaces',4,0],['cncf/prow-github-actions',4,1],
-    ['Gthulhu/Gthulhu',4,0],['kptdev/porch',4,1],['ROCm/k8s-gpu-dra-driver',4,0],['shadow-maint/shadow',4,0],
-    ['argoproj/argo-workflows',3,1],['AverageMarcus/devstats-viewer',3,0],['cert-manager/cert-manager',3,1],
-    ['k8s-operatorhub/community-operators',3,1],['k8snetworkplumbingwg/dra-driver-sriov',3,0],
-    ['kagent-dev/website',3,1],['kubernetes-sigs/external-dns',3,1],['kubernetes-sigs/signalhound',3,1],
-    ['lima-vm/lima',3,1],['nephio-project/catalog',3,0],['nephio-project/test-infra',3,0],
-    ['openwrt/openwrt',3,0],['prometheus/prometheus',3,1]],
-  cncf:['CNCF',352,60],
-  /* 已發佈且在 credits 欄具名的安全 advisory。⚠️ 只有 zephyr 那則有 CVE(CVE-2026-19737,Zephyr 自己的 CNA 發的,CVE.org 已公開但沒列 credits),
-     四則都還沒進 GitHub 全域 advisory DB 與 OSV(repo 已發佈 != 全域收錄)——Get-Advisory 會照實講,別擅自拿掉那幾句。
+  contribTop:[['kubernetes-sigs/kueue',147,1],['kubernetes/kubernetes',67,1],['open-telemetry/opentelemetry-cpp',42,1],
+    ['zephyrproject-rtos/zephyr',39,0],['RocketPy-Team/RocketPy',28,0],['kubernetes/test-infra',21,1],
+    ['ocudu/ocudu',14,0],['kubernetes-sigs/dra-driver-cpu',10,1],['kubernetes-sigs/dra-driver-nvidia-gpu',9,1],
+    ['apache/yunikorn-k8shim',8,0],['nephio-project/nephio',8,0],['kamailio/kamailio',7,0],
+    ['kubernetes-sigs/kernel-module-management',7,1],['open-telemetry/opentelemetry-collector-contrib',7,1],
+    ['cloud-native-taiwan/infra-labs-docs',6,0],['jaegertracing/jaeger-ui',6,1],['kubernetes-sigs/dranet',6,1],
+    ['kubernetes-sigs/prow',6,1],['llm-d/llm-d-router',6,1],['sysprog21/muxleq',6,0],
+    ['k8snetworkplumbingwg/dra-driver-sriov',5,0],['volcano-sh/volcano',5,1],
+    ['AcademySoftwareFoundation/rawtoaces',4,0],['cncf/prow-github-actions',4,1],['Gthulhu/Gthulhu',4,0],
+    ['kptdev/porch',4,1],['kubernetes-sigs/signalhound',4,1],['ROCm/k8s-gpu-dra-driver',4,0],
+    ['shadow-maint/shadow',4,0],['argoproj/argo-workflows',3,1],['AverageMarcus/devstats-viewer',3,0],
+    ['cert-manager/cert-manager',3,1],['containerd/containerd',3,1],['gke-labs/kueue-optimizer',3,0],
+    ['k8s-operatorhub/community-operators',3,1],['kagent-dev/website',3,1],
+    ['kubernetes-sigs/cluster-autoscaler',3,1],['kubernetes-sigs/external-dns',3,1],['kubernetes/website',3,1],
+    ['lima-vm/lima',3,1],['nephio-project/catalog',3,0],['nephio-project/test-infra',3,0],['openwrt/openwrt',3,0],
+    ['Project-HAMi/HAMi',3,1],['prometheus/prometheus',3,1]],
+  cncf:['CNCF',434,67],
+  /* 已發佈且在 credits 欄具名的安全 advisory。⚠️ zephyr 與 istio 兩則有 CVE(CVE-2026-19737 是 Zephyr 自己的 CNA 發的,CVE-2026-144418 是 GitHub 發的;CVE.org 都已公開,都沒列 credits),
+     istio 那則 2026-12-05 進了 GitHub 全域 advisory DB 與 OSV,另外五則都還沒有(repo 已發佈 != 全域收錄);GO-2026-6237 是 Go 漏洞資料庫的報告,OSV 有收錄——Get-Advisory 會照實講,別擅自拿掉那幾句。
      狀態查法:gh api repos/<repo>/security-advisories,或跑 personal-homepage/tools/security-watch.sh。 */
   advisories:[
+    {id:'GHSA-xwc2-cqp6-f85h', repo:'osrg/gobgp', sev:'5.3 medium', role:'reporter', pub:'2026-12-16',
+     fdn:'osrg', fix:'v4.9.0(v3 不修)',
+     what:'BGP 鄰居送來長度 12 的 VPLS NLRI 時,解碼沒填 route distinguisher 就當成成功;這條路由之後轉送給其他鄰居或送往 BMP 時解參考空指標,整個 gobgpd 當掉、所有 session 斷線。只有協商了 L2VPN/VPLS 的鄰居能觸發(CWE-476)。',
+     href:'https://github.com/osrg/gobgp/security/advisories/GHSA-xwc2-cqp6-f85h', bul:''},
+    {id:'GHSA-93vf-7wpc-3qjq', repo:'helm/helm', sev:'6.9 medium', role:'reporter', pub:'2026-12-07',
+     fdn:'CNCF Graduated', fix:'v4.3.3 / v3.22.2',
+     what:'chart 的 values.schema.json 用 $ref 指向外部網址或本機檔案時,Helm 驗證設定值會照著去讀:能對所在網路裡的服務發出請求、讀取本機檔案(讀到的內容攻擊者拿不到),回應沒有大小上限,也能把記憶體灌滿;只跑 helm template 或 helm lint 也會觸發(CWE-918、CWE-400、CWE-770)。',
+     href:'https://github.com/helm/helm/security/advisories/GHSA-93vf-7wpc-3qjq', bul:''},
     {id:'GHSA-27c4-m7hq-v6pw', repo:'nats-io/nats-server', sev:'6.5 medium', role:'reporter', pub:'2026-11-13',
      fdn:'CNCF Graduated', fix:'v2.14.9 / v2.15.2',
      what:'route 或 leafnode 的對端宣告過大的 queue 訂閱權重時,伺服器比對訊息會配置大量記憶體;這段工作握著訂閱清單的鎖,訊息投遞會卡住,伺服器也可能因記憶體耗盡而終止(CWE-770、CWE-789)。',
@@ -263,21 +275,25 @@ const D={
      what:'ESP32 的 I2S 驅動觸發沒接線的方向時解參考空指標;開了 userspace 的 ESP32-C6 上,獲准使用 I2S 裝置的使用者執行緒一次呼叫就能讓系統停機(CWE-476)。我回報 #115719 並寫了修正 #115721。',
      href:'https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-5g9q-h8wq-rrf3', bul:''},
     {id:'GHSA-qm8v-g4f9-qhjx', repo:'istio/istio', sev:'6.8 medium', role:'reporter', pub:'2026-08-27',
-     fdn:'CNCF Graduated', fix:'1.30.4 / 1.29.7',
+     cve:'CVE-2026-144418', gdb:true, fdn:'CNCF Graduated', fix:'1.30.4 / 1.29.7',
      what:'BackendTLSPolicy 的 caCertificateRefs 解不出來時,sidecar 丟掉 upstream 的 TLS socket 改送明文,加密與 CA 驗證同時失效且無聲;gateway 則 fail closed 不受影響。',
      href:'https://github.com/istio/istio/security/advisories/GHSA-qm8v-g4f9-qhjx',
      bul:'https://istio.io/latest/news/security/istio-security-2026-006/'},
     {id:'GHSA-j38h-7pfq-cxmw', repo:'volcano-sh/volcano', sev:'medium', role:'finder', pub:'2026-08-26',
      fdn:'CNCF Incubating', fix:'v1.15.2 (2026-08-29 已發布)',
      what:'DRA 容量會計的迭代量隨租戶可控的數字成長,已驗證的租戶可用可控的 device count 吃光 scheduler CPU,癱瘓整個叢集的排程(CWE-400 經由 CWE-834)。',
-     href:'https://github.com/volcano-sh/volcano/security/advisories/GHSA-j38h-7pfq-cxmw', bul:''}],
+     href:'https://github.com/volcano-sh/volcano/security/advisories/GHSA-j38h-7pfq-cxmw', bul:''},
+    {id:'GO-2026-6237', repo:'insomniacslk/dhcp', sev:'not rated', role:'reporter, fix author', pub:'2026-08-19',
+     fdn:'Go vulnerability database', fix:'c76316d (#583)',
+     what:'nclient4 收到 IPv4 payload 放不下 UDP 標頭的封包時,算出負的 DHCP 長度而 panic;同一個網段的人送一個畸形封包,就能讓用預設收包方式的 client 停擺。',
+     href:'https://pkg.go.dev/vuln/GO-2026-6237', bul:''}],
   /* 資料來源:people.cs.nycu.edu.tw/~hctsai1006/publications/(ORCID 同步),15 篇(2026-10-07 對過)。
      摘要表只放前 5 筆,完整清單見 pubsFull(Get-Publication -Full)。 */
   publications:[['IEEE SCC 2026','Ground-Side Mission Plan Compilation','Accepted'],
     ['IEEE WF-PST 2026','OOBWatch-S3: Zephyr Cold-Boot Race','Accepted'],
     ['ICAIMS 2026 (IEEE)','Band-as-Modality Learning','Accepted'],
     ['TASTI 2026','Reliability of Sentinel-2 Cloud Segmentation','Abstract accepted'],
-    ['SSRN 7448003','No Capacity Resurrection: Kubernetes DRA','preprint']],
+    ['arXiv 2612.26410','No Capacity Resurrection: Kubernetes DRA','preprint']],
   pubTotal:15,
   pubsFull:[
     {y:'2026',st:'Accepted',venue:'IEEE SCC 2026 (Space Computing Conference)',
@@ -292,9 +308,9 @@ const D={
     {y:'2026',st:'Abstract accepted',venue:'TASTI 2026 (Taiwan International Assembly of Space Science, Technology, and Industry), oral presentation',
      title:'Reliability of Sentinel-2 Cloud Segmentation Under Product-Level Shift',
      id:'10.2139/ssrn.7467639',au:'Hsiu-Chi Tsai, Chia-Tung Chung'},
-    {y:'2026',st:'preprint',venue:'SSRN',
-     title:'No Capacity Resurrection: Committed-effect Continuity for Kubernetes Dynamic Resource Allocation',
-     id:'10.2139/ssrn.7448003',au:'Hsiu-Chi Tsai'},
+    {y:'2026',st:'preprint',venue:'arXiv (cs.DC)',
+     title:'No Capacity Resurrection: Stateful Testing and Durable Allocation Semantics for Kubernetes Dynamic Resource Allocation',
+     id:'arXiv:2612.26410',au:'Hsiu-Chi Tsai'},
     {y:'2026',st:'preprint',venue:'arXiv (cs.DC)',
      title:'Trusted Floors Under Untrusted Learners: A Runtime Assured-SLO Guard for ML Serving',
      id:'arXiv:2607.09992',au:'Hsiu-Chi Tsai'},
@@ -337,7 +353,7 @@ const D={
   timeline:[['2023','總統教育獎 · 捷克進修 · 首次 COSCUP 講者'],
     ['2024','Nephio TSC · CTU GDG on Campus Lead · COSCUP O-RAN track organizer'],
     ['2025','IEEE R10 ACEI · 梅竹黑客松第一名 · O-RAN × NTN 研究'],
-    ['2026','CNCF Ambassador · Kubernetes v1.38 Release Team · 國科會研究創作獎 (114) · TASA 青年人才 · DRA 稽核']],
+    ['2026','CNCF Ambassador · Kubernetes v1.38 Release Team · Kueue DRA KEP-2941 共同作者 · 國科會研究創作獎 (114) · TASA 青年人才 · DRA 稽核']],
 };
 /* 計數字串只在這裡組一次；profile / README 種子 / Get-Contribution 全部用它。
    要改數字只改 D.stats，不要再去各處手改。 */
@@ -612,6 +628,7 @@ function buildSeed(){
     line('','CNCF Ambassador'),
     line('','Nephio (LFN) Technical Steering Committee member'),
     line('','Kubernetes v1.38 Release Team · Signal Shadow'),
+    line('','Kueue DRA KEP-2941 · Co-author'),
     line('','Zephyr RTOS / M5Stack platforms maintainer'),line(''),
     line('accent',STATSLINE),line(''),
     line('muted','whoami / Get-Contribution / Get-Advisory / Get-Publication / Get-Award'),line(''),
@@ -658,13 +675,9 @@ function buildSeed(){
     line('','  PR    #142355  ResourceSlice 的分數容量以值比對、不比字串，也修掉 semx 回報的 #142489'),
     line('','  PR    #142322  LimitRanger 的 limit 對 request 比例在任何 scale 都比得對'),
     line('','  PR    #141327  kubelet 的 CPU 換算在 int64 邊界不再 wrap'),line(''),
-    line('accent','kubernetes/website  ·  CNCF Graduated'),
-    line('','  PR    #57699   Limit Ranges 文件補上更新時不再重新檢查的範圍'),line(''),
     line('accent','open-telemetry/opentelemetry-cpp  ·  CNCF Incubating'),
     line('','  PR    #4502    Elasticsearch async export 的結果只回報一次，修自報的 #4338'),
     line('','  PR    #4337    Elasticsearch async ForceFlush 的 deadline 與完成計數'),line(''),
-    line('accent','zephyrproject-rtos/zephyr  ·  Linux Foundation'),
-    line('','  PR    #120491  nrfx 配不到 RX buffer 時歸還 TX block'),line(''),
     srcRow('完整且即時的進行中清單見 /open-source/', SRC.oss, '  '),
     line('muted','  合併後移入 Get-Contribution,並更新 D.stats 這一個地方就好。')]);
   D.pubsFull.forEach(function(p){
@@ -815,9 +828,9 @@ const CMDLETS={
       if(v.bul) o.push({parts:[['muted','  bulletin: '],['a',v.bul.replace('https://',''),v.bul]], txt:'  bulletin: '+v.bul});
     });
     o.push(line(''));
-    o.push(line('muted','四則都在 advisory 的 credits 欄具名、狀態 accepted。'));
-    o.push(line('muted','zephyr 那則有 CVE-2026-19737,由 Zephyr 自己發的,CVE.org 已公開;其餘三則還沒有 CVE。'));
-    o.push(line('muted','四則都還沒進 GitHub 全域 advisory 資料庫與 OSV。'));
+    o.push(line('muted','七則都在 credits 具名;六則 GHSA 的 credit 狀態是 accepted。'));
+    o.push(line('muted','zephyr 與 istio 兩則有 CVE:CVE-2026-19737 由 Zephyr 自己發,CVE-2026-144418 由 GitHub 發,CVE.org 都已公開;其餘五則沒有 CVE。'));
+    o.push(line('muted','istio 那則已進 GitHub 全域 advisory 資料庫與 OSV,另外五則都還沒有。'));
     return o.concat([line(''), srcRow('/open-source/#advisories', SRC.oss+'#advisories')]);}},
   'get-project':{params:[],help:'List representative projects',run:function(){
     return table(['Project','Focus'],D.projects).concat([line(''), srcRow('/experience/', SRC.exp)]);}},

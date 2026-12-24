@@ -37,9 +37,9 @@
     {
       "year": "2026",
       "status": "preprint",
-      "venue": "SSRN",
-      "title": "No Capacity Resurrection: Committed-effect Continuity for Kubernetes Dynamic Resource Allocation",
-      "identifier": "10.2139/ssrn.7448003",
+      "venue": "arXiv (cs.DC)",
+      "title": "No Capacity Resurrection: Stateful Testing and Durable Allocation Semantics for Kubernetes Dynamic Resource Allocation",
+      "identifier": "arXiv:2612.26410",
       "authors": "Hsiu-Chi Tsai"
     },
     {
@@ -145,7 +145,7 @@
       "status": "Abstract accepted"
     },
     {
-      "venue": "SSRN 7448003",
+      "venue": "arXiv 2612.26410",
       "title": "No Capacity Resurrection: Kubernetes DRA",
       "status": "preprint"
     }

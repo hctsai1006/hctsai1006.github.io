@@ -210,11 +210,14 @@ describe('Get-Advisory', () => {
     assert.ok(result.values.length >= 3);
     for (const row of result.values) {
       assert.equal(prop(row, 'HasCve'), String(prop(row, 'Cve')) !== '');
-      assert.equal(prop(row, 'InGlobalDatabase'), false);
     }
     const byId = new Map(result.values.map((row) => [String(prop(row, 'Id')), row]));
     assert.equal(prop(byId.get('GHSA-5g9q-h8wq-rrf3'), 'Cve'), 'CVE-2026-19737');
-    assert.equal(prop(byId.get('GHSA-qm8v-g4f9-qhjx'), 'HasCve'), false);
+    assert.equal(prop(byId.get('GHSA-qm8v-g4f9-qhjx'), 'Cve'), 'CVE-2026-144418');
+    assert.deepEqual(
+      result.values.filter((row) => prop(row, 'InGlobalDatabase') === true).map((row) => String(prop(row, 'Id'))),
+      ['GHSA-qm8v-g4f9-qhjx'],
+    );
   });
 
   it('emits the id, repository, severity and links', async () => {
@@ -229,8 +232,8 @@ describe('Get-Advisory', () => {
 
   it('filters by -Foundation', async () => {
     const result = await run(need('get-advisory'), { Foundation: 'graduated' });
-    // NATS and Istio are both CNCF Graduated; Volcano is Incubating and Zephyr is under the Linux Foundation.
-    assert.deepEqual(result.values.map((v) => prop(v, 'Repository')), ['nats-io/nats-server', 'istio/istio']);
+    // Helm, NATS and Istio are CNCF Graduated; Volcano is Incubating and Zephyr is under the Linux Foundation.
+    assert.deepEqual(result.values.map((v) => prop(v, 'Repository')), ['helm/helm', 'nats-io/nats-server', 'istio/istio']);
   });
 });
 

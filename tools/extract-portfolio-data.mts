@@ -69,7 +69,7 @@ interface RawData {
   contribTop: Array<[string, number, 0 | 1]>;
   cncf: [string, number, number];
   advisories: Array<{
-    id: string; repo: string; sev: string; role: string; pub: string; cve?: string;
+    id: string; repo: string; sev: string; role: string; pub: string; cve?: string; gdb?: boolean;
     fdn: string; fix: string; what: string; href: string; bul: string;
   }>;
   publications: Array<[string, string, string]>;
@@ -215,6 +215,7 @@ function reshape(d: RawData): Artifact[] {
           role: a.role,
           published: a.pub,
           cve: a.cve ?? null,
+          inGlobalDatabase: a.gdb === true,
           foundation: a.fdn,
           fixedIn: a.fix,
           summary: a.what,
