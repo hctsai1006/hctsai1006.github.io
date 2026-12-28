@@ -3,7 +3,7 @@
   "foundations": {
     "cncf": {
       "label": "CNCF",
-      "merged": 441,
+      "merged": 442,
       "repositories": 70
     }
   },
@@ -35,7 +35,7 @@
     },
     {
       "repository": "kubernetes/test-infra",
-      "merged": 21,
+      "merged": 22,
       "cncf": true
     },
     {
@@ -49,17 +49,17 @@
       "cncf": true
     },
     {
+      "repository": "kamailio/kamailio",
+      "merged": 10,
+      "cncf": false
+    },
+    {
       "repository": "kubernetes-sigs/dra-driver-nvidia-gpu",
       "merged": 9,
       "cncf": true
     },
     {
       "repository": "apache/yunikorn-k8shim",
-      "merged": 8,
-      "cncf": false
-    },
-    {
-      "repository": "kamailio/kamailio",
       "merged": 8,
       "cncf": false
     },
