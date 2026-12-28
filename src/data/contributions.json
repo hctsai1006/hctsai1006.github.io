@@ -3,14 +3,14 @@
   "foundations": {
     "cncf": {
       "label": "CNCF",
-      "merged": 434,
-      "repositories": 67
+      "merged": 442,
+      "repositories": 70
     }
   },
   "top": [
     {
       "repository": "kubernetes-sigs/kueue",
-      "merged": 147,
+      "merged": 148,
       "cncf": true
     },
     {
@@ -20,12 +20,12 @@
     },
     {
       "repository": "open-telemetry/opentelemetry-cpp",
-      "merged": 42,
+      "merged": 43,
       "cncf": true
     },
     {
       "repository": "zephyrproject-rtos/zephyr",
-      "merged": 39,
+      "merged": 40,
       "cncf": false
     },
     {
@@ -35,7 +35,7 @@
     },
     {
       "repository": "kubernetes/test-infra",
-      "merged": 21,
+      "merged": 22,
       "cncf": true
     },
     {
@@ -45,8 +45,13 @@
     },
     {
       "repository": "kubernetes-sigs/dra-driver-cpu",
-      "merged": 10,
+      "merged": 11,
       "cncf": true
+    },
+    {
+      "repository": "kamailio/kamailio",
+      "merged": 10,
+      "cncf": false
     },
     {
       "repository": "kubernetes-sigs/dra-driver-nvidia-gpu",
@@ -61,11 +66,6 @@
     {
       "repository": "nephio-project/nephio",
       "merged": 8,
-      "cncf": false
-    },
-    {
-      "repository": "kamailio/kamailio",
-      "merged": 7,
       "cncf": false
     },
     {
