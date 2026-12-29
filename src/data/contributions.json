@@ -3,8 +3,8 @@
   "foundations": {
     "cncf": {
       "label": "CNCF",
-      "merged": 442,
-      "repositories": 70
+      "merged": 446,
+      "repositories": 71
     }
   },
   "top": [
@@ -15,7 +15,7 @@
     },
     {
       "repository": "kubernetes/kubernetes",
-      "merged": 67,
+      "merged": 70,
       "cncf": true
     },
     {

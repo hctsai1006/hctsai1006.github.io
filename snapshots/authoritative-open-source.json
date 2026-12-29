@@ -1,9 +1,9 @@
 {
   "capturedFrom": "/home/winlab/dev/personal-homepage/open-source/index.html",
-  "capturedAt": "2026-12-28",
+  "capturedAt": "2026-12-29",
   "metrics": {
-    "merged": 653,
-    "projects": 136,
+    "merged": 657,
+    "projects": 137,
     "foundations": 11
   },
   "cncfRepositories": [
@@ -63,7 +63,7 @@
     "open-telemetry/opentelemetry-collector-contrib",
     "open-telemetry/opentelemetry-cpp",
     "open-telemetry/opentelemetry-helm-charts",
-    "openchoreo/openchoreo",
+    "openriti-platform/openriti",
     "opentofu/opentofu",
     "perses/perses",
     "project-zot/helm-charts",
@@ -76,6 +76,7 @@
     "score-spec/score-go",
     "score-spec/score-k8s",
     "submariner-io/submariner-operator",
+    "tektoncd/pipeline",
     "volcano-sh/volcano"
   ]
 }
