@@ -3,8 +3,8 @@
   "foundations": {
     "cncf": {
       "label": "CNCF",
-      "merged": 442,
-      "repositories": 70
+      "merged": 453,
+      "repositories": 73
     }
   },
   "top": [
@@ -15,7 +15,7 @@
     },
     {
       "repository": "kubernetes/kubernetes",
-      "merged": 67,
+      "merged": 71,
       "cncf": true
     },
     {
@@ -44,14 +44,14 @@
       "cncf": false
     },
     {
+      "repository": "kamailio/kamailio",
+      "merged": 13,
+      "cncf": false
+    },
+    {
       "repository": "kubernetes-sigs/dra-driver-cpu",
       "merged": 11,
       "cncf": true
-    },
-    {
-      "repository": "kamailio/kamailio",
-      "merged": 10,
-      "cncf": false
     },
     {
       "repository": "kubernetes-sigs/dra-driver-nvidia-gpu",
@@ -60,6 +60,11 @@
     },
     {
       "repository": "apache/yunikorn-k8shim",
+      "merged": 8,
+      "cncf": false
+    },
+    {
+      "repository": "cloud-native-taiwan/infra-labs-docs",
       "merged": 8,
       "cncf": false
     },
@@ -79,11 +84,6 @@
       "cncf": true
     },
     {
-      "repository": "cloud-native-taiwan/infra-labs-docs",
-      "merged": 6,
-      "cncf": false
-    },
-    {
       "repository": "jaegertracing/jaeger-ui",
       "merged": 6,
       "cncf": true
@@ -95,6 +95,11 @@
     },
     {
       "repository": "kubernetes-sigs/prow",
+      "merged": 6,
+      "cncf": true
+    },
+    {
+      "repository": "kubernetes-sigs/signalhound",
       "merged": 6,
       "cncf": true
     },
@@ -124,6 +129,11 @@
       "cncf": false
     },
     {
+      "repository": "apache/yunikorn-core",
+      "merged": 4,
+      "cncf": false
+    },
+    {
       "repository": "cncf/prow-github-actions",
       "merged": 4,
       "cncf": true
@@ -135,11 +145,6 @@
     },
     {
       "repository": "kptdev/porch",
-      "merged": 4,
-      "cncf": true
-    },
-    {
-      "repository": "kubernetes-sigs/signalhound",
       "merged": 4,
       "cncf": true
     },
@@ -165,6 +170,11 @@
     },
     {
       "repository": "cert-manager/cert-manager",
+      "merged": 3,
+      "cncf": true
+    },
+    {
+      "repository": "cncf-tags/container-device-interface",
       "merged": 3,
       "cncf": true
     },
@@ -225,6 +235,11 @@
     },
     {
       "repository": "Project-HAMi/HAMi",
+      "merged": 3,
+      "cncf": true
+    },
+    {
+      "repository": "prometheus-community/helm-charts",
       "merged": 3,
       "cncf": true
     },
